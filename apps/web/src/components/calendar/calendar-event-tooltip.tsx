@@ -61,7 +61,8 @@ function ActivityTooltipContent({ event }: { event: ActivityEvent }) {
             event.sport === SPORT_TYPE.CYCLING ||
             event.sport === SPORT_TYPE.TRAIL_RUNNING ||
             event.sport === SPORT_TYPE.SWIMMING ||
-            event.sport === SPORT_TYPE.HIKING) && (
+            event.sport === SPORT_TYPE.HIKING ||
+            event.sport === SPORT_TYPE.SNOWSHOE) && (
             <div className="flex justify-between items-center text-xs">
               <span className="text-gray-600 dark:text-gray-400">
                 {m.distance()}

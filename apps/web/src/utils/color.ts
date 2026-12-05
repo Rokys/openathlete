@@ -103,7 +103,7 @@ export const getSportColor = (sport: SPORT_TYPE) => {
     case SPORT_TYPE.SNOWBOARD:
       return 'bg-sky-100 hover:bg-sky-200 dark:bg-sky-900 dark:hover:bg-sky-900 border-sky-200 dark:border-sky-800/50';
     case SPORT_TYPE.SNOWSHOE:
-      return 'bg-cyan-100 hover:bg-cyan-200 dark:bg-cyan-900 dark:hover:bg-cyan-900 border-cyan-200 dark:border-cyan-800/50';
+      return 'bg-amber-100 hover:bg-amber-200 dark:bg-amber-900 dark:hover:bg-amber-900 border-amber-200 dark:border-amber-800/50';
     case SPORT_TYPE.SOCCER:
       return 'bg-emerald-100 hover:bg-emerald-200 dark:bg-emerald-900 dark:hover:bg-emerald-900 border-emerald-200 dark:border-emerald-800/50';
     case SPORT_TYPE.SQUASH:

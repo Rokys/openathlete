@@ -403,6 +403,7 @@ export const SPORT_CONFIG: Record<SPORT_TYPE, SportStatisticsConfig> = {
     speedUnit: 'km/h',
     speedLabel: 'speed',
   },
+  // SNOWSHOE is shown as "Race walking" in this fork (same enum value, no migration)
   [SPORT_TYPE.SNOWSHOE]: {
     showDistance: true,
     showSpeed: true,
@@ -411,8 +412,8 @@ export const SPORT_CONFIG: Record<SPORT_TYPE, SportStatisticsConfig> = {
     showElevation: true,
     showHeartrate: true,
     showPower: false,
-    showCadence: false,
-    showSplits: false,
+    showCadence: true,
+    showSplits: true,
     speedUnit: 'min/km',
     speedLabel: 'pace',
   },

@@ -13,6 +13,7 @@ import playingBadminton from '@/assets/icons/sports/playing_badminton.svg';
 import playingGolf from '@/assets/icons/sports/playing_golf.svg';
 import playingSoccer from '@/assets/icons/sports/playing_soccer.svg';
 import playingTennis from '@/assets/icons/sports/playing_tennis.svg';
+import raceWalking from '@/assets/icons/sports/race_walking.svg';
 import rockClimbing from '@/assets/icons/sports/rock_climbing.svg';
 import rowingMachine from '@/assets/icons/sports/rowing_machine.svg';
 import run from '@/assets/icons/sports/run.svg';
@@ -110,7 +111,7 @@ export function SportIcon({ sport, className }: P) {
       case SPORT_TYPE.SNOWBOARD:
         return freestyleSkiing;
       case SPORT_TYPE.SNOWSHOE:
-        return hiking;
+        return raceWalking;
       case SPORT_TYPE.SOCCER:
         return playingSoccer;
       case SPORT_TYPE.SQUASH:
